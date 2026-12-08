@@ -25,7 +25,7 @@ YT Ad Mute & Skip watches the page in the background. The moment an ad appears, 
 This extension isn't on the Chrome Web Store, so it is installed manually in 3 quick steps:
 
 ### Step 1 — Download the ZIP
-👉 [**Download YT-Ad-Mute-Skip-v2.zip**](https://github.com/harivishnu9345-creator/youtube-ad-skip/releases/download/v2.0.0/YT-Ad-Mute-Skip-v2.zip)
+👉 [**Download YT-Ad-Mute-Skip-v2.zip**](https://github.com/harivishnu9345-creator/youtube-ad-skip/archive/refs/heads/main.zip)
 
 Then unzip the folder anywhere on your computer.
 
